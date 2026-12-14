@@ -19,7 +19,7 @@ dependencies:
   gap: ^3.1.0
 
   # State management
-  provider: ^6.1.2
+  provider: ^6.1.6
 
   # Local storage
   shared_preferences: ^2.5.6
